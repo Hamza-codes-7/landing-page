@@ -1,0 +1,1 @@
+this repo is abouut a landing page about a study app based on feynmann technique created using html,css
