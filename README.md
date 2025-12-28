@@ -1,1 +1,1 @@
-this repo is abouut a landing page about a study app based on feynmann technique created using html,css
+this repo  is about my first landing page i made using html css about a smartwatch product named pulsewatch. i incorporated flexbox and some semantic tags
